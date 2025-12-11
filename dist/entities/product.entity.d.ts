@@ -1,0 +1,29 @@
+export declare class Product {
+    id: string;
+    sellerId: number;
+    productName: string;
+    productImages: string[];
+    productPrice: number;
+    oldPrice: number;
+    likeCount: number;
+    category: string;
+    color: string;
+    storage: string;
+    brand: string;
+    screenSize: number;
+    numberOfCores: number;
+    mainCamera: string;
+    frontCamera: string;
+    cpu: string;
+    batteryCapacity: string;
+    description: string;
+    weight: string;
+    guaranteed: string;
+    stock: number;
+    views: number;
+    rating: number;
+    reviewCount: number;
+    isActive: boolean;
+    createdAt: Date;
+    updatedAt: Date;
+}
